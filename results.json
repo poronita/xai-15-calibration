@@ -1,0 +1,14 @@
+[
+  {
+    "model": "forest",
+    "ece": 0.0829,
+    "brier": 0.067,
+    "log_loss": 0.2554
+  },
+  {
+    "model": "forest + isotonic",
+    "ece": 0.0148,
+    "brier": 0.0583,
+    "log_loss": 0.2184
+  }
+]
